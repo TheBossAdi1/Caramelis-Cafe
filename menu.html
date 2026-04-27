@@ -1,0 +1,547 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Caramelis Cafe Menu - Japanese soufflé pancakes, crepes, specialty drinks, and desserts">
+    <meta name="keywords" content="menu, soufflé pancakes, crepes, coffee, frappe, desserts, Timișoara">
+    <title>Menu | Caramelis Cafe</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body class="menu-page">
+    <!-- Fixed Navigation Bar -->
+    <nav class="fixed-navbar" id="navbar">
+        <div class="navbar-container">
+            <a href="index.html" class="navbar-logo">
+                <img src="Logo.png" alt="Caramelis Cafe Logo">
+            </a>
+            <div class="navbar-menu">
+                <a href="index.html#home" class="navbar-link" data-translate="nav-home">Home</a>
+                <a href="index.html#about" class="navbar-link" data-translate="nav-about">About Us</a>
+                <a href="index.html#services" class="navbar-link" data-translate="nav-services">Services</a>
+                <a href="index.html#gallery" class="navbar-link" data-translate="nav-gallery">Gallery</a>
+                <a href="index.html#contact" class="navbar-link" data-translate="nav-contact">Contact</a>
+            </div>
+            <div class="language-toggle navbar-lang">
+                <button id="lang-en" class="lang-btn active" data-lang="en">EN</button>
+                <button id="lang-ro" class="lang-btn" data-lang="ro">RO</button>
+            </div>
+            <button class="mobile-menu-toggle" id="mobile-menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Menu Navigation -->
+    <nav class="menu-nav" id="menu-nav">
+        <div class="container">
+            <a href="#souffle" class="menu-nav-link active" data-translate="nav-souffle">Soufflé Pancakes</a>
+            <a href="#crepes" class="menu-nav-link" data-translate="nav-crepes">Crepes</a>
+            <a href="#drinks" class="menu-nav-link" data-translate="nav-drinks">Drinks</a>
+        </div>
+    </nav>
+
+    <!-- Menu Content -->
+    <main class="menu-content">
+        <div class="container">
+            <!-- SOUFFLÉ PANCAKES -->
+            <section class="menu-category" id="souffle">
+                <h2 class="category-title" data-translate="category-souffle">Clătite Soufflé</h2>
+                
+                <div class="menu-items">
+                    <!-- Berry Berry -->
+                    <div class="menu-item fade-in" id="berry-berry">
+                        <div class="menu-item-image">
+                            <!-- Replace with client-provided image -->
+                            <img src="https://imageproxy.wolt.com/assets/6916ff762d5740aaaa5a3749" alt="Berry Berry Soufflé">
+                        </div>
+                        <div class="menu-item-details">
+                            <h3 class="item-name" >Berry Berry</h3>
+                            <p class="item-description">Soufflé pancake with forest fruit sauce, whipped cream, fruits</p>
+                            <p class="item-description-ro">Clătită Soufflé, sos fructe de pădure, frișcă, fructe</p>
+                            <div class="item-footer">
+                                <span class="item-price">49 RON</span>
+                                <span class="item-weight">250g</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Nutella Lover -->
+                    <div class="menu-item fade-in" id="nutella-lover">
+                        <div class="menu-item-image">
+                            <!-- Replace with client-provided image -->
+                            <img src="https://imageproxy.wolt.com/assets/6916ffef6a3cfe31e63932ef" alt="Nutella Lover Soufflé">
+                            <span class="popular-badge" data-translate="popular">Popular</span>
+                        </div>
+                        <div class="menu-item-details">
+                            <h3 class="item-name" data-translate="item-nutella-lover">Nutella Lover</h3>
+                            <p class="item-description">Soufflé with Nutella sauce, whipped cream, strawberries</p>
+                            <p class="item-description-ro">Clătită Soufflé, sos Nutella, frișcă, căpșuni</p>
+                            <div class="item-footer">
+                                <span class="item-price">49 RON</span>
+                                <span class="item-weight">250g</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Caramelis -->
+                    <div class="menu-item fade-in" id="caramelis">
+                        <div class="menu-item-image">
+                            <!-- Replace with client-provided image -->
+                            <img src="https://imageproxy.wolt.com/assets/6916ff822d5740aaaa5a374d" alt="Caramelis Soufflé">
+                            <span class="popular-badge" data-translate="popular">Popular</span>
+                        </div>
+                        <div class="menu-item-details">
+                            <h3 class="item-name" data-translate="item-caramelis">Caramelis</h3>
+                            <p class="item-description">Soufflé with caramel sauce, whipped cream, biscuit crumble, bananas</p>
+                            <p class="item-description-ro">Clătită Soufflé, sos caramel, frișcă, crumble de biscuiți, banane</p>
+                            <div class="item-footer">
+                                <span class="item-price">51 RON</span>
+                                <span class="item-weight">270g</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Pistachio -->
+                    <div class="menu-item fade-in" id="pistachio">
+                        <div class="menu-item-image">
+                            <!-- Replace with client-provided image -->
+                            <img src="https://imageproxy.wolt.com/assets/691701e997dc9b47c093ce43" alt="Pistachio Soufflé">
+                            <span class="popular-badge" data-translate="popular">Popular</span>
+                        </div>
+                        <div class="menu-item-details">
+                            <h3 class="item-name" data-translate="item-pistachio">Pistachio</h3>
+                            <p class="item-description">Soufflé with pistachio sauce, whipped cream, pistachio crumble, raspberries</p>
+                            <p class="item-description-ro">Clătită Soufflé, sos fistic, frișcă, crumble fistic, zmeură</p>
+                            <div class="item-footer">
+                                <span class="item-price">54 RON</span>
+                                <span class="item-weight">260g</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Oreo -->
+                    <div class="menu-item fade-in" id="oreo">
+                        <div class="menu-item-image">
+                            <!-- Replace with client-provided image -->
+                            <img src="https://imageproxy.wolt.com/assets/6916fff76a3cfe31e63932f6" alt="Oreo Soufflé">
+                        </div>
+                        <div class="menu-item-details">
+                            <h3 class="item-name" data-translate="item-oreo">Oreo</h3>
+                            <p class="item-description">Soufflé with bittersweet chocolate-Oreo sauce, whipped cream, Oreo biscuits</p>
+                            <p class="item-description-ro">Clătită Soufflé, sos ciocolată amăruie cu Oreo, frișcă, biscuiți Oreo</p>
+                            <div class="item-footer">
+                                <span class="item-price">49 RON</span>
+                                <span class="item-weight">270g</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- ChocoPorto -->
+                    <div class="menu-item fade-in" id="chocoporto">
+                        <div class="menu-item-image">
+                            <!-- Replace with client-provided image -->
+                            <img src="https://imageproxy.wolt.com/assets/6916ff942d5740aaaa5a3752" alt="ChocoPorto Soufflé">
+                        </div>
+                        <div class="menu-item-details">
+                            <h3 class="item-name" data-translate="item-chocoporto">ChocoPorto</h3>
+                            <p class="item-description">Soufflé with orange sauce, Belgian milk chocolate, whipped cream, walnut crumble, orange</p>
+                            <p class="item-description-ro">Clătită Soufflé, sos portocale, sos ciocolată belgiană cu lapte, frișcă, crumble nucă, portocală</p>
+                            <div class="item-footer">
+                                <span class="item-price">49 RON</span>
+                                <span class="item-weight">270g</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Exotic -->
+                    <div class="menu-item fade-in" id="exotic">
+                        <div class="menu-item-image">
+                            <!-- Replace with client-provided image -->
+                            <img src="https://imageproxy.wolt.com/assets/6916ffca2d5740aaaa5a3784" alt="Exotic Soufflé">
+                            <span class="popular-badge" data-translate="popular">Popular</span>
+                        </div>
+                        <div class="menu-item-details">
+                            <h3 class="item-name" data-translate="item-exotic">Exotic</h3>
+                            <p class="item-description">Soufflé with white Belgian chocolate, fresh fruits, mango topping</p>
+                            <p class="item-description-ro">Clătită Soufflé, ciocolată belgiană albă, fructe proaspete, topping mango</p>
+                            <div class="item-footer">
+                                <span class="item-price">59 RON</span>
+                                <span class="item-weight">280g</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Biscoff -->
+                    <div class="menu-item fade-in" id="biscoff">
+                        <div class="menu-item-image">
+                            <!-- Replace with client-provided image -->
+                            <img src="https://imageproxy.wolt.com/assets/69455296d07ddbce97c7adf5" alt="Biscoff Soufflé">
+                        </div>
+                        <div class="menu-item-details">
+                            <h3 class="item-name" data-translate="item-biscoff">Biscoff</h3>
+                            <p class="item-description">Soufflé with Biscoff sauce and crumbles</p>
+                            <p class="item-description-ro">Soufflé cu sos Biscoff și crumbles</p>
+                            <div class="item-footer">
+                                <span class="item-price">59 RON</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- CLASSIC CREPES -->
+            <section class="menu-category" id="crepes">
+                <h2 class="category-title" data-translate="category-crepes">Clătite Clasice</h2>
+                
+                <div class="menu-items">
+                    <!-- Dubai Kunefe Crepe -->
+                    <div class="menu-item fade-in" id="dubai-kunefe">
+                        <div class="menu-item-image">
+                            <!-- Replace with client-provided image -->
+                            <img src="https://imageproxy.wolt.com/assets/6916ffba2d5740aaaa5a376d" alt="Dubai Kunefe Crepe">
+                        </div>
+                        <div class="menu-item-details">
+                            <h3 class="item-name" data-translate="item-dubai-kunefe">Dubai Kunefe Crepe</h3>
+                            <p class="item-description">Crepe filled with kunefe (fidea) and pistachio cream, served with Belgian chocolate and ice cream</p>
+                            <p class="item-description-ro">Clătită umplută cu kunefe (fidea) și cremă de fistic, servită cu ciocolată belgiană și înghețată</p>
+                            <div class="item-footer">
+                                <span class="item-price">54 RON</span>
+                                <span class="item-weight">240g</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Fresh Fruits Yummy -->
+                    <div class="menu-item fade-in" id="fresh-fruits-yummy">
+                        <div class="menu-item-image">
+                            <!-- Replace with client-provided image -->
+                            <img src="https://imageproxy.wolt.com/assets/6916ffd72d5740aaaa5a3799" alt="Fresh Fruits Yummy">
+                        </div>
+                        <div class="menu-item-details">
+                            <h3 class="item-name" data-translate="item-fresh-fruits">Fresh Fruits Yummy</h3>
+                            <p class="item-description">Crepe filled with Belgian chocolate, topped with fresh fruit pieces</p>
+                            <p class="item-description-ro">Clătită umplută cu ciocolată belgiană, decorată cu bucăți de fructe proaspete</p>
+                            <div class="item-footer">
+                                <span class="item-price">49 RON</span>
+                                <span class="item-weight">300g</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Banana Sushi Roll -->
+                    <div class="menu-item fade-in" id="banana-sushi-roll">
+                        <div class="menu-item-image">
+                            <!-- Replace with client-provided image -->
+                            <img src="https://imageproxy.wolt.com/assets/6916ff446a3cfe31e6393296" alt="Banana Sushi Roll">
+                        </div>
+                        <div class="menu-item-details">
+                            <h3 class="item-name" data-translate="item-banana-sushi">Banana Sushi Roll</h3>
+                            <p class="item-description">Rolled crepe with banana, served with Belgian chocolate</p>
+                            <p class="item-description-ro">Clătită rulată cu banană, servită cu ciocolată belgiană</p>
+                            <div class="item-footer">
+                                <span class="item-price">49 RON</span>
+                                <span class="item-weight">220g</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Pistachio Banana Sushi Roll -->
+                    <div class="menu-item fade-in" id="pistachio-banana-sushi">
+                        <div class="menu-item-image">
+                            <!-- Replace with client-provided image -->
+                            <img src="https://imageproxy.wolt.com/assets/6916ff332d5740aaaa5a36ec" alt="Pistachio Banana Sushi Roll">
+                        </div>
+                        <div class="menu-item-details">
+                            <h3 class="item-name" data-translate="item-pistachio-banana-sushi">Pistachio Banana Sushi Roll</h3>
+                            <p class="item-description">Rolled crepe with banana, served with pistachio cream</p>
+                            <p class="item-description-ro">Clătită rulată cu banană, servită cu cremă de fistic</p>
+                            <div class="item-footer">
+                                <span class="item-price">49 RON</span>
+                                <span class="item-weight">280g</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- DRINKS -->
+            <section class="menu-category" id="drinks">
+                <h2 class="category-title" data-translate="category-drinks">Coffee, Frappe & Milkshakes</h2>
+                
+                <div class="menu-items">
+                    <!-- Ruby Latte -->
+                    <div class="menu-item fade-in" id="ruby-latte">
+                        <div class="menu-item-image">
+                            <!-- Replace with client-provided image -->
+                            <img src="https://imageproxy.wolt.com/assets/6917006097dc9b47c093cd4a" alt="Ruby Latte">
+                        </div>
+                        <div class="menu-item-details">
+                            <h3 class="item-name" data-translate="item-ruby-latte">Ruby Latte</h3>
+                            <div class="item-footer">
+                                <span class="item-price">23 RON</span>
+                                <span class="item-weight">330ml</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Ruby Latte Decaf -->
+                    <div class="menu-item fade-in" id="ruby-latte-decaf">
+                        <div class="menu-item-image">
+                            <!-- Replace with client-provided image -->
+                            <img src="https://imageproxy.wolt.com/assets/6917006797dc9b47c093cd4d" alt="Ruby Latte Decaf">
+                        </div>
+                        <div class="menu-item-details">
+                            <h3 class="item-name" data-translate="item-ruby-latte-decaf">Ruby Latte Decaf</h3>
+                            <div class="item-footer">
+                                <span class="item-price">23 RON</span>
+                                <span class="item-weight">330ml</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Flavored Latte -->
+                    <div class="menu-item fade-in" id="flavored-latte">
+                        <div class="menu-item-image">
+                            <!-- Replace with client-provided image -->
+                            <img src="https://imageproxy.wolt.com/assets/691703386a3cfe31e639344c" alt="Flavored Latte">
+                        </div>
+                        <div class="menu-item-details">
+                            <h3 class="item-name" data-translate="item-flavored-latte">Flavored Latte</h3>
+                            <div class="item-footer">
+                                <span class="item-price">22 RON</span>
+                                <span class="item-weight">330ml</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Pistachio Frappe -->
+                    <div class="menu-item fade-in" id="pistachio-frappe">
+                        <div class="menu-item-image">
+                            <!-- Replace with client-provided image -->
+                            <img src="https://imageproxy.wolt.com/assets/691700272d5740aaaa5a37cb" alt="Pistachio Frappe">
+                        </div>
+                        <div class="menu-item-details">
+                            <h3 class="item-name" data-translate="item-pistachio-frappe">Pistachio Frappe</h3>
+                            <div class="item-footer">
+                                <span class="item-price">30 RON</span>
+                                <span class="item-weight">500ml</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Salty Caramello Frappe -->
+                    <div class="menu-item fade-in" id="salty-caramello-frappe">
+                        <div class="menu-item-image">
+                            <!-- Replace with client-provided image -->
+                            <img src="https://imageproxy.wolt.com/assets/691700392d5740aaaa5a37cd" alt="Salty Caramello Frappe">
+                            <span class="popular-badge" data-translate="popular">Popular</span>
+                        </div>
+                        <div class="menu-item-details">
+                            <h3 class="item-name" data-translate="item-salty-caramello">Salty Caramello Frappe</h3>
+                            <div class="item-footer">
+                                <span class="item-price">30 RON</span>
+                                <span class="item-weight">500ml</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Vanilla Frappe -->
+                    <div class="menu-item fade-in" id="vanilla-frappe">
+                        <div class="menu-item-image">
+                            <!-- Replace with client-provided image -->
+                            <img src="https://imageproxy.wolt.com/assets/691703c72d5740aaaa5a3974" alt="Vanilla Frappe">
+                        </div>
+                        <div class="menu-item-details">
+                            <h3 class="item-name" data-translate="item-vanilla-frappe">Vanilla Frappe</h3>
+                            <div class="item-footer">
+                                <span class="item-price">30 RON</span>
+                                <span class="item-weight">500ml</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Mango Milkshake -->
+                    <div class="menu-item fade-in" id="mango-milkshake">
+                        <div class="menu-item-image">
+                            <!-- Replace with client-provided image -->
+                            <img src="https://imageproxy.wolt.com/assets/6917008597dc9b47c093cd57" alt="Mango Milkshake">
+                        </div>
+                        <div class="menu-item-details">
+                            <h3 class="item-name" data-translate="item-mango-milkshake">Mango Milkshake</h3>
+                            <div class="item-footer">
+                                <span class="item-price">30 RON</span>
+                                <span class="item-weight">500ml</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Strawberry Milkshake -->
+                    <div class="menu-item fade-in" id="strawberry-milkshake">
+                        <div class="menu-item-image">
+                            <!-- Replace with client-provided image -->
+                            <img src="https://imageproxy.wolt.com/assets/6917008e97dc9b47c093cd5b" alt="Strawberry Milkshake">
+                        </div>
+                        <div class="menu-item-details">
+                            <h3 class="item-name" data-translate="item-strawberry-milkshake">Strawberry Milkshake</h3>
+                            <div class="item-footer">
+                                <span class="item-price">30 RON</span>
+                                <span class="item-weight">500ml</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Caramello Milkshake -->
+                    <div class="menu-item fade-in" id="caramello-milkshake">
+                        <div class="menu-item-image">
+                            <!-- Replace with client-provided image -->
+                            <img src="https://imageproxy.wolt.com/assets/6917009897dc9b47c093cd61" alt="Caramello Milkshake">
+                        </div>
+                        <div class="menu-item-details">
+                            <h3 class="item-name" data-translate="item-caramello-milkshake">Caramello Milkshake</h3>
+                            <div class="item-footer">
+                                <span class="item-price">30 RON</span>
+                                <span class="item-weight">500ml</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Bubble Gum Milkshake -->
+                    <div class="menu-item fade-in" id="bubblegum-milkshake">
+                        <div class="menu-item-image">
+                            <!-- Replace with client-provided image -->
+                            <img src="https://imageproxy.wolt.com/assets/691700a497dc9b47c093cd66" alt="Bubble Gum Milkshake">
+                        </div>
+                        <div class="menu-item-details">
+                            <h3 class="item-name" data-translate="item-bubblegum-milkshake">Bubble Gum Milkshake</h3>
+                            <div class="item-footer">
+                                <span class="item-price">30 RON</span>
+                                <span class="item-weight">500ml</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- LEMONADE & HOT DRINKS -->
+                <h2 class="category-title" data-translate="category-lemonade">Lemonade & Hot Drinks</h2>
+                
+                <div class="menu-items">
+                    <!-- Classic Lemonade -->
+                    <div class="menu-item fade-in" id="classic-lemonade">
+                        <div class="menu-item-image">
+                            <!-- Replace with client-provided image -->
+                            <img src="https://imageproxy.wolt.com/assets/691701286a3cfe31e6393370" alt="Classic Lemonade">
+                        </div>
+                        <div class="menu-item-details">
+                            <h3 class="item-name" data-translate="item-classic-lemonade">Limonadă Clasică</h3>
+                            <div class="item-footer">
+                                <span class="item-price">25 RON</span>
+                                <span class="item-weight">500ml</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Lavender Lemonade -->
+                    <div class="menu-item fade-in" id="lavender-lemonade">
+                        <div class="menu-item-image">
+                            <!-- Replace with client-provided image -->
+                            <img src="https://imageproxy.wolt.com/assets/691701346a3cfe31e6393377" alt="Lavender Lemonade">
+                        </div>
+                        <div class="menu-item-details">
+                            <h3 class="item-name" data-translate="item-lavender-lemonade">Limonadă Lavandă</h3>
+                            <div class="item-footer">
+                                <span class="item-price">30 RON</span>
+                                <span class="item-weight">500ml</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Rose Lemonade -->
+                    <div class="menu-item fade-in" id="rose-lemonade">
+                        <div class="menu-item-image">
+                            <!-- Replace with client-provided image -->
+                            <img src="https://images.unsplash.com/photo-1556679343-c7306c1976bc?w=600&q=80" alt="Rose Lemonade Placeholder">
+                        </div>
+                        <div class="menu-item-details">
+                            <h3 class="item-name" data-translate="item-rose-lemonade">Limonadă Trandafir</h3>
+                            <div class="item-footer">
+                                <span class="item-price">30 RON</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Dark Hot Chocolate -->
+                    <div class="menu-item fade-in" id="dark-chocolate">
+                        <div class="menu-item-image">
+                            <!-- Replace with client-provided image -->
+                            <img src="https://imageproxy.wolt.com/assets/6916feef97dc9b47c093cbff" alt="Dark Hot Chocolate">
+                        </div>
+                        <div class="menu-item-details">
+                            <h3 class="item-name" data-translate="item-dark-chocolate">Ciocolată Neagră</h3>
+                            <div class="item-footer">
+                                <span class="item-price">23 RON</span>
+                                <span class="item-weight">330ml</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Hazelnut Hot Chocolate -->
+                    <div class="menu-item fade-in" id="hazelnut-chocolate">
+                        <div class="menu-item-image">
+                            <!-- Replace with client-provided image -->
+                            <img src="https://images.unsplash.com/photo-1542990253-0d0f5be5f0ed?w=600&q=80" alt="Hazelnut Hot Chocolate Placeholder">
+                        </div>
+                        <div class="menu-item-details">
+                            <h3 class="item-name" data-translate="item-hazelnut-chocolate">Ciocolată cu Alune</h3>
+                            <div class="item-footer">
+                                <span class="item-price">28 RON</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Mint Hot Chocolate -->
+                    <div class="menu-item fade-in" id="mint-chocolate">
+                        <div class="menu-item-image">
+                            <!-- Replace with client-provided image -->
+                            <img src="https://images.unsplash.com/photo-1517487881594-2787fef5ebf7?w=600&q=80" alt="Mint Hot Chocolate Placeholder">
+                        </div>
+                        <div class="menu-item-details">
+                            <h3 class="item-name" data-translate="item-mint-chocolate">Ciocolată cu Mentă</h3>
+                            <div class="item-footer">
+                                <span class="item-price">28 RON</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Warm Ginger & Mint Lemonade -->
+                    <div class="menu-item fade-in" id="ginger-mint-lemonade">
+                        <div class="menu-item-image">
+                            <!-- Replace with client-provided image -->
+                            <img src="https://imageproxy.wolt.com/assets/6917010497dc9b47c093cde2" alt="Warm Ginger Mint Lemonade">
+                        </div>
+                        <div class="menu-item-details">
+                            <h3 class="item-name" data-translate="item-ginger-mint">Warm Ginger & Mint Lemonade</h3>
+                            <div class="item-footer">
+                                <span class="item-price">30 RON</span>
+                                <span class="item-weight">330ml</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Caramelis Cafe. <span data-translate="footer-text">All rights reserved. Made with love in Timișoara.</span></p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

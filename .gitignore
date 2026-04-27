@@ -1,0 +1,15 @@
+# Windows
+Thumbs.db
+desktop.ini
+
+# IDEs
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+
+# Temporary files
+*.log
+tmp/
+temp/

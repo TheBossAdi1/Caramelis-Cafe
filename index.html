@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Caramelis Cafe - Specialty café & dessert place famous for Japanese soufflé pancakes, specialty drinks, and pink aesthetic vibes in Timișoara">
+    <meta name="keywords" content="cafe, soufflé pancakes, desserts, coffee, Timișoara, pink cafe, Instagram cafe">
+    <title>Caramelis Cafe | Sweet moments, pink vibes, soufflé magic</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <!-- Fixed Navigation Bar -->
+    <nav class="fixed-navbar" id="navbar">
+        <div class="navbar-container">
+            <a href="#home" class="navbar-logo">
+                <img src="Logo.png" alt="Caramelis Cafe Logo">
+            </a>
+            <div class="navbar-menu">
+                <a href="#home" class="navbar-link" data-translate="nav-home">Home</a>
+                <a href="menu.html" class="navbar-link" data-translate="nav-menu">Menu</a>
+                <a href="#about" class="navbar-link" data-translate="nav-about">About Us</a>
+                <a href="#services" class="navbar-link" data-translate="nav-services">Services</a>
+                <a href="#gallery" class="navbar-link" data-translate="nav-gallery">Gallery</a>
+                <a href="#contact" class="navbar-link" data-translate="nav-contact">Contact</a>
+            </div>
+            <div class="language-toggle navbar-lang">
+                <button id="lang-en" class="lang-btn active" data-lang="en">EN</button>
+                <button id="lang-ro" class="lang-btn" data-lang="ro">RO</button>
+            </div>
+            <button class="mobile-menu-toggle" id="mobile-menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <!-- Client-provided hero image -->
+        <div class="hero-image">
+            <img src="hero photo.png" alt="Caramelis Cafe Interior" class="hero-bg">
+            <div class="hero-overlay"></div>
+        </div>
+        
+        <div class="hero-content">
+            <h1 class="cafe-name">Caramelis Cafe</h1>
+            <p class="tagline" data-translate="tagline">Sweet moments, pink vibes, soufflé magic</p>
+            
+            <!-- Opening Status Indicator -->
+            <div class="opening-status" id="opening-status">
+                <span class="status-dot"></span>
+                <span class="status-text" data-translate="status-text"></span>
+            </div>
+            
+            <div class="hero-cta">
+                <a href="menu.html" class="btn btn-primary" data-translate="view-menu">View Menu</a>
+                <a href="https://wolt.com/ro/rou/timisoara/restaurant/caramelis-cafe" target="_blank" class="btn btn-secondary" data-translate="order-wolt">Order on Wolt</a>
+                <a href="https://maps.google.com/?q=Caramelis+Cafe+Timisoara" target="_blank" class="btn btn-outline" data-translate="get-directions">Get Directions</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Photo Stripe Navigation -->
+    <section class="photo-stripe">
+        <div class="stripe-container">
+            <!-- Replace with client-provided menu item images -->
+            <div class="stripe-item" data-item="pistachio">
+                <img src="https://imageproxy.wolt.com/assets/691701e997dc9b47c093ce43" alt="Pistachio Soufflé">
+                <div class="stripe-overlay">
+                    <span data-translate="pistachio-souffle">Pistachio Soufflé</span>
+                </div>
+            </div>
+            <div class="stripe-item" data-item="nutella-lover">
+                <img src="https://imageproxy.wolt.com/assets/6916ffef6a3cfe31e63932ef" alt="Nutella Lover">
+                <div class="stripe-overlay">
+                    <span data-translate="nutella-lover">Nutella Lover</span>
+                </div>
+            </div>
+            <div class="stripe-item" data-item="exotic">
+                <img src="https://imageproxy.wolt.com/assets/6916ffca2d5740aaaa5a3784" alt="Exotic Soufflé">
+                <div class="stripe-overlay">
+                    <span data-translate="exotic-souffle">Exotic Soufflé</span>
+                </div>
+            </div>
+            <div class="stripe-item" data-item="ruby-latte">
+                <img src="https://imageproxy.wolt.com/assets/6917006097dc9b47c093cd4a" alt="Ruby Latte">
+                <div class="stripe-overlay">
+                    <span data-translate="ruby-latte">Ruby Latte</span>
+                </div>
+            </div>
+            <div class="stripe-item" data-item="salty-caramello-frappe">
+                <img src="https://imageproxy.wolt.com/assets/691700392d5740aaaa5a37cd" alt="Salty Caramello Frappe">
+                <div class="stripe-overlay">
+                    <span data-translate="salty-caramello">Salty Caramello</span>
+                </div>
+            </div>
+            <div class="stripe-item" data-item="caramelis">
+                <img src="https://imageproxy.wolt.com/assets/6916ff822d5740aaaa5a374d" alt="Caramelis Soufflé">
+                <div class="stripe-overlay">
+                    <span data-translate="caramelis-souffle">Caramelis Soufflé</span>
+                </div>
+            </div>
+            <!-- Duplicate items for seamless loop -->
+            <div class="stripe-item" data-item="pistachio">
+                <img src="https://imageproxy.wolt.com/assets/691701e997dc9b47c093ce43" alt="Pistachio Soufflé">
+                <div class="stripe-overlay">
+                    <span data-translate="pistachio-souffle">Pistachio Soufflé</span>
+                </div>
+            </div>
+            <div class="stripe-item" data-item="nutella-lover">
+                <img src="https://imageproxy.wolt.com/assets/6916ffef6a3cfe31e63932ef" alt="Nutella Lover">
+                <div class="stripe-overlay">
+                    <span data-translate="nutella-lover">Nutella Lover</span>
+                </div>
+            </div>
+            <div class="stripe-item" data-item="exotic">
+                <img src="https://imageproxy.wolt.com/assets/6916ffca2d5740aaaa5a3784" alt="Exotic Soufflé">
+                <div class="stripe-overlay">
+                    <span data-translate="exotic-souffle">Exotic Soufflé</span>
+                </div>
+            </div>
+            <div class="stripe-item" data-item="ruby-latte">
+                <img src="https://imageproxy.wolt.com/assets/6917006097dc9b47c093cd4a" alt="Ruby Latte">
+                <div class="stripe-overlay">
+                    <span data-translate="ruby-latte">Ruby Latte</span>
+                </div>
+            </div>
+            <div class="stripe-item" data-item="salty-caramello-frappe">
+                <img src="https://imageproxy.wolt.com/assets/691700392d5740aaaa5a37cd" alt="Salty Caramello Frappe">
+                <div class="stripe-overlay">
+                    <span data-translate="salty-caramello">Salty Caramello</span>
+                </div>
+            </div>
+            <div class="stripe-item" data-item="caramelis">
+                <img src="https://imageproxy.wolt.com/assets/6916ff822d5740aaaa5a374d" alt="Caramelis Soufflé">
+                <div class="stripe-overlay">
+                    <span data-translate="caramelis-souffle">Caramelis Soufflé</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-content fade-in">
+                <div class="about-text">
+                    <h2 data-translate="about-title">About Caramelis</h2>
+                    <p data-translate="about-p1">Welcome to Caramelis Cafe, a women-owned specialty café in the heart of Timișoara. We've created a cozy, trendy space where pink aesthetics meet premium quality.</p>
+                    <p data-translate="about-p2">Famous for our signature Japanese soufflé pancakes and specialty drinks, every visit is an experience worth sharing. Our Instagram-worthy ambiance and delicious creations make us a favorite destination for university students, tourists, and groups looking for sweet moments.</p>
+                    <p data-translate="about-p3">From late-evening hangouts to special celebrations, Caramelis is your go-to place for memorable experiences and exceptional desserts.</p>
+                </div>
+                <div class="about-image">
+                    <!-- Client-provided interior image -->
+                    <img src="interior.png" alt="Caramelis Cafe Interior">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="container">
+            <h2 data-translate="services-title">What We Offer</h2>
+            <div class="services-grid fade-in">
+                <div class="service-card">
+                    <div class="service-icon">🥞</div>
+                    <h3 data-translate="service-pancakes">Japanese Soufflé Pancakes</h3>
+                    <p data-translate="service-pancakes-desc">Our signature fluffy, cloud-like pancakes made fresh to order. A true Japanese delicacy.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">📚</div>
+                    <h3 data-translate="service-student">Student-Friendly Space</h3>
+                    <p data-translate="service-student-desc">Free WiFi, cozy corners, and a quiet atmosphere perfect for studying or working on projects.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🐕</div>
+                    <h3 data-translate="service-pets">Pet-Friendly Café</h3>
+                    <p data-translate="service-pets-desc">Bring your furry friends! We welcome well-behaved dogs and provide a comfortable space for everyone.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🍹</div>
+                    <h3 data-translate="service-cocktails">Specialty Drinks & Bar</h3>
+                    <p data-translate="service-cocktails-desc">From Ruby Lattes to Pistachio Frappes, explore our unique drink menu and bar selection.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">📸</div>
+                    <h3 data-translate="service-instagram">Instagram-Worthy Vibes</h3>
+                    <p data-translate="service-instagram-desc">Pink aesthetic decor designed for the perfect photo. Every corner is picture-perfect!</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🎉</div>
+                    <h3 data-translate="service-events">Events & Celebrations</h3>
+                    <p data-translate="service-events-desc">Host birthdays, parties, or special occasions. Custom desserts and memorable experiences.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery" id="gallery">
+        <div class="container">
+            <h2 data-translate="gallery-title">Our Vibe</h2>
+            <div class="gallery-grid fade-in">
+                <!-- Client-provided gallery photos -->
+                <div class="gallery-item" data-index="0">
+                    <img src="interior2.png" alt="Caramelis interior">
+                </div>
+                <div class="gallery-item" data-index="1">
+                    <img src="interior3.png" alt="Pink flower wall decor">
+                </div>
+                <div class="gallery-item" data-index="2">
+                    <img src="interior4.png" alt="Cozy pink seating">
+                </div>
+               
+                <div class="gallery-item" data-index="4">
+                    <img src="interior6.png" alt="Pink interior details">
+                </div>
+                <div class="gallery-item" data-index="5">
+                    <img src="extirior.png" alt="Cafe exterior entrance">
+                </div>
+                <div class="gallery-item" data-index="6">
+                    <img src="extirior1.png" alt="Outdoor seating area">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lightbox for Gallery -->
+    <div class="lightbox" id="lightbox">
+        <span class="lightbox-close">&times;</span>
+        <img src="" alt="Gallery Image" id="lightbox-img">
+        <div class="lightbox-nav">
+            <button class="lightbox-prev">‹</button>
+            <button class="lightbox-next">›</button>
+        </div>
+    </div>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <h2 data-translate="contact-title">Visit Us</h2>
+            <div class="contact-content fade-in">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <h3 data-translate="address-title">Address</h3>
+                        <p > Strada Eugeniu de Savoya 15, 123455 Timișoara</p>
+                    </div>
+                    <div class="contact-item">
+                        <h3 data-translate="phone-title">Phone</h3>
+                        <a href="tel:+40123456789" class="contact-link">+40 768 317 042</a>
+                    </div>
+                    <div class="contact-item">
+                        <h3 data-translate="follow-title">Follow Us</h3>
+                        <div class="social-links">
+                            <a href="https://instagram.com/carameliscafe" target="_blank" class="social-link">
+                                <i class="fab fa-instagram"></i> Instagram
+                            </a>
+                            <a href="https://facebook.com/carameliscafe" target="_blank" class="social-link">
+                                <i class="fab fa-facebook"></i> Facebook
+                            </a>
+                            <a href="https://tiktok.com/@carameliscafe" target="_blank" class="social-link">
+                                <i class="fab fa-tiktok"></i> TikTok
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <div class="amenities">
+                        <div class="amenity-badge">
+                            <span class="amenity-icon">🐕</span>
+                            <span data-translate="dogs-allowed">Dogs Allowed</span>
+                        </div>
+                        <div class="amenity-badge">
+                            <span class="amenity-icon">💳</span>
+                            <span data-translate="card-payment">Card & NFC</span>
+                        </div>
+                        <div class="amenity-badge">
+                            <span class="amenity-icon">☕</span>
+                            <span data-translate="cozy-atmosphere">Cozy & Quiet</span>
+                        </div>
+                        <div class="amenity-badge">
+                            <span class="amenity-icon">🍸</span>
+                            <span data-translate="bar-onsite">Bar on Site</span>
+                        </div>
+                        <div class="amenity-badge">
+                            <span class="amenity-icon">📚</span>
+                            <span data-translate="student-friendly">Student Friendly</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-map">
+                    <!-- Replace with actual Google Maps embed for Caramelis Cafe location -->
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2781.585383552!2d21.227200000000!3d45.759700000000!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47455d0000000000%3A0x0000000000000000!2sEugeniu%20de%20Savoya%2015%2C%20Timi%C8%99oara%20300254%2C%20Rom%C3%A2nia!5e0!3m2!1sen!2sro!4v1730000000000!5m2!1sen!2sro" 
+                        width="600" 
+                        height="450" 
+                        style="border:0;" 
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Caramelis Cafe. <span data-translate="footer-text">All rights reserved. Made with love in Timișoara.</span></p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
